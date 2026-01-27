@@ -1,0 +1,36 @@
+.wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 400px;
+  height: 400px;
+  margin: 0 , auto;
+}
+
+.image {
+  cursor: pointer;
+  width: 400px;
+  height: 400px;
+  background-image: url(../images/download.png);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.cancel{
+  cursor: pointer;
+  position: absolute;
+  z-index: 10;
+  right: 20px;
+  top: 20px;
+  width: 20px;
+  height: 20px;
+  background-image: url(../images/cancel.png);
+  background-size: 100%;
+  background-position: center;
+  display: none;
+}
+
+input[type='file']{
+  display: none;
+}
+
